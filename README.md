@@ -1,1 +1,1 @@
-Working On Marketing Channels Of [`SHFP`](https://SHFP.IR) And Its Subsets Brands | Life-Long-Learner
+Working On [`SHFP`](https://SHFP.IR) And Its Subsets Brands as A Marketer | Life-Long-Learner & AI-Lover
